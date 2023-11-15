@@ -66,10 +66,7 @@
 
 2.  jc
 
-    Uses crisisMMD NLP, very david weir  
-    Also OpenCalais semantic news analysis so very similar  
-    From initials, more likely to be justin crow (phd student) than Prof John Caroll  
-    Justin.Crow@sussex.ac.uk  
+    Justin.Crow@sussex.ac.uk PhD research (mostly obviated).
 
 3.  intek
 
